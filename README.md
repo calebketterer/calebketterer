@@ -2,7 +2,7 @@
 
 I'm a Penn State graduate who takes front-end software engineering contracts, rock climbs across the country, authors *The Earth Kingdom Urchins*, and writes, performs, and produces publicly distributed music. I tend to keep my art, writing, and music [here](https://sites.google.com/view/calebketterer?usp=sharing&pli=1&authuser=0).
 
-My most recent project is https://calebketterer.github.io/SpaceLens, which is a cross platform storage management app.
+My most recent project is https://calebketterer.github.io/SpaceLens, which is a cross-platform disk management app.
 
 Many of my software projects are hosted on https://calebketterer.github.io.
 
