@@ -2,9 +2,11 @@
 
 I'm a Penn State graduate who takes front-end software engineering contracts, rock climbs across the country, authors *The Earth Kingdom Urchins*, and writes, performs, and produces publicly distributed music. I tend to keep my art, writing, and music [here](https://sites.google.com/view/calebketterer?usp=sharing&pli=1&authuser=0).
 
-My most recent personal software project is https://calebketterer.github.io, where I host various games, animations, and links.
+My most recent project is https://calebketterer.github.io/SpaceLens, which is a cross platform storage management app.
 
-Feel free to contact me via email at calebketterer8@gmail.com.
+Many of my software projects are hosted on https://calebketterer.github.io.
+
+Feel free to contact me via email at calebketterer8@gmail.com!
 
 <!--
 **calebketterer/calebketterer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
